@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "updated": "2026-12-24",
+  "source": "https://www.goodsqc.com/",
+  "marketplaces": [
+    {
+      "slug": "taobao",
+      "name": "Taobao",
+      "qc_finder_url": "https://www.goodsqc.com/taobao-qc-finder",
+      "product_url_template": "https://www.goodsqc.com/product/taobao/{item_id}"
+    },
+    {
+      "slug": "weidian",
+      "name": "Weidian",
+      "qc_finder_url": "https://www.goodsqc.com/weidian-qc-finder",
+      "product_url_template": "https://www.goodsqc.com/product/weidian/{item_id}"
+    },
+    {
+      "slug": "1688",
+      "name": "1688",
+      "qc_finder_url": "https://www.goodsqc.com/1688-qc-finder",
+      "product_url_template": "https://www.goodsqc.com/product/1688/{item_id}"
+    }
+  ],
+  "shopping_agents": [
+    { "name": "KakoBuy", "slug": "kakobuy", "qc_finder_url": "https://www.goodsqc.com/kakobuy-qc-finder" },
+    { "name": "Oopbuy", "slug": "oopbuy", "qc_finder_url": "https://www.goodsqc.com/oopbuy-qc-finder" },
+    { "name": "LitBuy", "slug": "litbuy", "qc_finder_url": "https://www.goodsqc.com/litbuy-qc-finder" },
+    { "name": "CNFans", "slug": "cnfans", "qc_finder_url": "https://www.goodsqc.com/cnfans-qc-finder" },
+    { "name": "ACBuy", "slug": "acbuy", "qc_finder_url": "https://www.goodsqc.com/acbuy-qc-finder" },
+    { "name": "AllChinaBuy", "slug": "allchinabuy", "qc_finder_url": "https://www.goodsqc.com/allchinabuy-qc-finder" },
+    { "name": "Superbuy", "slug": "superbuy", "qc_finder_url": "https://www.goodsqc.com/superbuy-qc-finder" },
+    { "name": "CSSBuy", "slug": "cssbuy", "qc_finder_url": "https://www.goodsqc.com/cssbuy-qc-finder" },
+    { "name": "JoyaBuy", "slug": "joyabuy", "qc_finder_url": "https://www.goodsqc.com/joyabuy-qc-finder" },
+    { "name": "Hipobuy", "slug": "hipobuy", "qc_finder_url": "https://www.goodsqc.com/hipobuy-qc-finder" },
+    { "name": "WheeBuy", "slug": "wheebuy", "qc_finder_url": "https://www.goodsqc.com/wheebuy-qc-finder" },
+    { "name": "BBDBuy", "slug": "bbdbuy", "qc_finder_url": "https://www.goodsqc.com/bbdbuy-qc-finder" },
+    { "name": "ITaoBuy", "slug": "itaobuy", "qc_finder_url": "https://www.goodsqc.com/itaobuy-qc-finder" },
+    { "name": "USFans", "slug": "usfans", "qc_finder_url": "https://www.goodsqc.com/usfans-qc-finder" }
+  ]
+}
