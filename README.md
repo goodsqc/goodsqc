@@ -8,6 +8,8 @@
 - **Official Discord Server:** https://discord.gg/7VwCFxjuFJ
 - **Open-Source Link Parser:** https://github.com/goodsqc/china-shopping-link-parser
 
+- **Chrome Web Store Extension:** https://chromewebstore.google.com/detail/goodsqc-qc-finder/hbobfjacmcdlgopnhjmanhlkllmpllka
+- **Official MCP Registry:** https://registry.modelcontextprotocol.io/v0/servers?search=io.github.goodsqc/goodsqc-mcp-server (`io.github.goodsqc/goodsqc-mcp-server`)
 ---
 
 ## Platform Overview (December 2026)
